@@ -17,6 +17,6 @@ public class FetchAllRecords {
 
         } catch (SQLException e) {
             e.printStackTrace();
-        }
+        } ///this would throw an sql exception
     }
 }
